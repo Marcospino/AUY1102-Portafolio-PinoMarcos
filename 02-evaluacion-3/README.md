@@ -4,3 +4,4 @@ En esta práctica se documenta la configuración y ejecución de flujos automati
 
 - **Cómic:** [Ver cómic de la práctica](comic/76d95f4d-ccc1-42bb-ac58-68238bf1d354.webp)
 - **Evidencias:** `evidencias/Captura3.png` y `evidencias/Captura4.png`
+- **Repositorio base:** [AUY1102-EP3-MarcosPino](https://github.com/Marcospino/AUY1102-EP3-MarcosPino)

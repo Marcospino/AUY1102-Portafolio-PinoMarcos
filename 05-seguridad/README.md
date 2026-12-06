@@ -4,3 +4,4 @@ En esta práctica se revisan las medidas de seguridad aplicadas al repositorio y
 
 - **Cómic:** [Ver cómic de la práctica](comic/0ae8dbc6-f8f6-4ef7-9b8c-9e260ad9.jpg)
 - **Evidencias:** `evidencias/captura 9.png` y `evidencias/Captura10.png`
+- **Repositorio base:** [AUY1102-Pipeline](https://github.com/Marcospino/AUY1102-Pipeline)

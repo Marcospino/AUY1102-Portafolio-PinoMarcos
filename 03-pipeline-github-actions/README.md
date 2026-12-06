@@ -4,3 +4,4 @@ En esta práctica se revisa la automatización de flujos de integración y despl
 
 - **Cómic:** [Ver cómic de la práctica](comic/8aee81b1-016b-4fa4-9f89-ddb8ffdd.jpg)
 - **Evidencias:** `evidencias/Captura5.png` y `evidencias/Captura6.png`
+- **Repositorios base:** [AUY1102-Pipeline](https://github.com/Marcospino/AUY1102-Pipeline) y [unidadIIICICD](https://github.com/Marcospino/unidadIIICICD)

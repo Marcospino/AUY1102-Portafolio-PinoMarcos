@@ -4,3 +4,4 @@ En esta práctica se analizan las métricas DORA (**Deployment Frequency**, **Le
 
 - **Cómic:** [Ver cómic de la práctica](comic/eac1b3d3-8a5e-498d-b7ca-88d68db.jpg)
 - **Evidencias:** `evidencias/Captura7.png` y `evidencias/Captura8.png`
+- **Repositorio base:** [AUY1102-DORA](https://github.com/Marcospino/AUY1102-DORA)

@@ -17,3 +17,9 @@ Este repositorio reúne las cinco prácticas desarrolladas durante el semestre e
 
 ## Declaración de Uso de Herramientas y/o IA
 - Se utilizó apoyo de inteligencia artificial como herramienta de ilustración/apoyo visual para generar o diseñar viñetas de los cómics, revisadas y complementadas con capturas reales del trabajo propio.
+## Repositorios Base
+- **Práctica 1 (Evaluación 2):** [AUY1102-Pipeline](https://github.com/Marcospino/AUY1102-Pipeline)
+- **Práctica 2 (Evaluación 3):** [AUY1102-EP3-MarcosPino](https://github.com/Marcospino/AUY1102-EP3-MarcosPino)
+- **Práctica 3 (Pipeline con GitHub Actions):** [AUY1102-Pipeline](https://github.com/Marcospino/AUY1102-Pipeline) y [unidadIIICICD](https://github.com/Marcospino/unidadIIICICD)
+- **Práctica 4 (Métricas DORA):** [AUY1102-DORA](https://github.com/Marcospino/AUY1102-DORA)
+- **Práctica 5 (Seguridad):** [AUY1102-Pipeline](https://github.com/Marcospino/AUY1102-Pipeline)
